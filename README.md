@@ -16,7 +16,7 @@ Windows 11 tuning, PC monitoring, and game performance testing.
 ## Интерфейс / Screenshots
 
 <p>
-  <img src="windows-overview.png" alt="Обзор системы в Ultimate Tweaks / Ultimate Tweaks system overview" width="650">
+  <img src="windows-overview.png" alt="Обзор системы в Ultimate Tweaks / Ultimate Tweaks system overview" width="600">
   <img src="windows-tray.png" alt="Мониторинг и управление из трея / System tray monitoring and controls" width="224">
 </p>
 
