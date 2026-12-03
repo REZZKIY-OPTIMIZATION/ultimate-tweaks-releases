@@ -4,6 +4,8 @@
 
 [Русский](#русский) · [English](#english)
 
+[Канал / Announcements](https://t.me/ultimatetweaks_by_rezzkiy) · [Отзывы и поддержка / Reviews and support](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Лично автору / Message REZZKIY](https://t.me/pazhiloyadmin)
+
 ## Русский
 
 **Ultimate Tweaks** — приложение для настройки Windows 11, диагностики ПК и сравнения производительности до и после изменений. Подходит для компьютеров и ноутбуков. Интерфейс доступен на русском и английском.
@@ -18,6 +20,10 @@
 | Использовать переносной комплект | Запускать приложение с флешки и использовать заранее добавленные установщики без сети |
 
 Откройте нужный раздел и прочитайте описание настройки перед применением. Для игр сначала сделайте замер с исходными настройками, затем повторите ту же сцену после изменения. Результат зависит от ПК, драйвера и игры.
+
+### Отзывы и поддержка
+
+Релизы и инструкции выходят в Telegram-канале. Вопросы, отзывы и предложения оставляйте в группе обсуждений через кнопку «Прокомментировать». Чтобы обратиться к REZZKIY в общем обсуждении, напишите @pazhiloyadmin в сообщении. Код активации, подтверждение оплаты и запрос на ручную оптимизацию отправляйте автору в личный чат. [Открыть обсуждение](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Написать REZZKIY лично](https://t.me/pazhiloyadmin)
 
 ### Ultimate Tweaks Pro — $12
 
@@ -53,6 +59,10 @@
 
 Review the description before applying a setting. For game tuning, record a baseline and repeat the same scene after making a change. Results vary with hardware, drivers, and games.
 
+### Reviews and support
+
+Release announcements and guides are published in the Telegram channel. Use the discussion group for questions, reviews, and suggestions. Mention @pazhiloyadmin in a comment to reach REZZKIY in the group. Send activation codes, payment confirmations, and manual tuning requests privately. [Open the discussion](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Message REZZKIY privately](https://t.me/pazhiloyadmin)
+
 ### Ultimate Tweaks Pro — $12
 
 Diagnostics and supported rollbacks are free. Pro unlocks gated tweaks, software installation, and game profiles. The author issues a .license file for your PC. Once activated, it works offline on that PC, including when you run the app from a USB drive.
@@ -81,5 +91,4 @@ A separate service for users who want their PC tuned for their hardware and game
 ## Авторы / Credits
 
 Ultimate Tweaks by **REZZKIY**. Источник части настроек / Source of selected tweaks: [Ultimate by FR33THY](https://github.com/FR33THYFR33THY/Ultimate).
-
 
