@@ -2,6 +2,8 @@
 
 # Ultimate Tweaks by REZZKIY
 
+**[Скачать Ultimate Tweaks / Download Ultimate Tweaks](https://github.com/REZZKIY-OPTIMIZATION/ultimate-tweaks-releases/releases/latest/download/Ultimate-Tweaks.zip)** · [Что нового / Release notes](https://github.com/REZZKIY-OPTIMIZATION/ultimate-tweaks-releases/releases/latest)
+
 [Русский](#русский) · [English](#english)
 
 [Канал / Announcements](https://t.me/ultimatetweaks_by_rezzkiy) · [Отзывы и поддержка / Reviews and support](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Лично автору / Message REZZKIY](https://t.me/pazhiloyadmin)
@@ -22,6 +24,8 @@
 Откройте нужный раздел и прочитайте описание настройки перед применением. Для игр сначала сделайте замер с исходными настройками, затем повторите ту же сцену после изменения. Результат зависит от ПК, драйвера и игры.
 
 ### Отзывы и поддержка
+
+В приложении ссылки на канал и обсуждение находятся в **Настройки → Telegram**.
 
 Релизы и инструкции выходят в Telegram-канале. Вопросы, отзывы и предложения оставляйте в группе обсуждений через кнопку «Прокомментировать». Чтобы обратиться к REZZKIY в общем обсуждении, напишите @pazhiloyadmin в сообщении. Код активации, подтверждение оплаты и запрос на ручную оптимизацию отправляйте автору в личный чат. [Открыть обсуждение](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Написать REZZKIY лично](https://t.me/pazhiloyadmin)
 
@@ -60,6 +64,8 @@
 Review the description before applying a setting. For game tuning, record a baseline and repeat the same scene after making a change. Results vary with hardware, drivers, and games.
 
 ### Reviews and support
+
+In the app, open **Settings → Telegram** to find the announcements channel and discussion group.
 
 Release announcements and guides are published in the Telegram channel. Use the discussion group for questions, reviews, and suggestions. Mention @pazhiloyadmin in a comment to reach REZZKIY in the group. Send activation codes, payment confirmations, and manual tuning requests privately. [Open the discussion](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Message REZZKIY privately](https://t.me/pazhiloyadmin)
 
