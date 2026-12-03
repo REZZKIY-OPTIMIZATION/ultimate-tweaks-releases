@@ -1,100 +1,116 @@
-<img src="ultimate-tweaks-cover.png" alt="Ultimate Tweaks by REZZKIY" width="1200">
+<p align="center">
+  <img src="ultimate-tweaks-cover.png" alt="Ultimate Tweaks by REZZKIY · Windows 11" width="1080">
+</p>
 
-# Ultimate Tweaks by REZZKIY
+# Ultimate Tweaks
 
-**[Скачать Ultimate Tweaks / Download Ultimate Tweaks](https://github.com/REZZKIY-OPTIMIZATION/ultimate-tweaks-releases/releases/latest/download/Ultimate-Tweaks.zip)** · [Что нового / Release notes](https://github.com/REZZKIY-OPTIMIZATION/ultimate-tweaks-releases/releases/latest)
+Настройка Windows 11, мониторинг ПК и замеры в играх.  
+Windows 11 tuning, PC monitoring, and game performance testing.
+
+**[Скачать ZIP / Download ZIP](https://github.com/REZZKIY-OPTIMIZATION/ultimate-tweaks-releases/releases/latest/download/Ultimate-Tweaks.zip)** · [Что нового / Release notes](https://github.com/REZZKIY-OPTIMIZATION/ultimate-tweaks-releases/releases/latest)
+
+[Канал обновлений / Announcements](https://t.me/ultimatetweaks_by_rezzkiy) · [Отзывы и вопросы / Reviews and support](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Написать автору / Message REZZKIY](https://t.me/pazhiloyadmin)
 
 [Русский](#русский) · [English](#english)
 
-[Канал / Announcements](https://t.me/ultimatetweaks_by_rezzkiy) · [Отзывы и поддержка / Reviews and support](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Лично автору / Message REZZKIY](https://t.me/pazhiloyadmin)
+## Интерфейс / Screenshots
+
+<p>
+  <img src="windows-overview.png" alt="Обзор системы в Ultimate Tweaks / Ultimate Tweaks system overview" width="650">
+  <img src="windows-tray.png" alt="Мониторинг и управление из трея / System tray monitoring and controls" width="224">
+</p>
+
+## Ultimate Tweaks Pro и ручная оптимизация / Pro and manual tuning
+
+<p>
+  <a href="#ultimate-tweaks-pro--12"><img src="telegram-pro.png" alt="Ultimate Tweaks Pro · $12" width="408"></a>
+  <a href="#ручная-оптимизация-от-rezzkiy--25"><img src="telegram-manual.png" alt="Ручная оптимизация от REZZKIY / Manual tuning · $25" width="408"></a>
+</p>
 
 ## Русский
 
-**Ultimate Tweaks** — приложение для настройки Windows 11, диагностики ПК и сравнения производительности до и после изменений. Подходит для компьютеров и ноутбуков. Интерфейс доступен на русском и английском.
+### Что умеет приложение
 
-| Что можно делать | Для чего это |
-| --- | --- |
-| Настраивать Windows | Управлять оформлением, автозагрузкой и выбранными компонентами Windows из одного окна |
-| Следить за состоянием ПК | Смотреть нагрузку, доступные датчики и сеть в окне приложения или в трее |
-| Сравнивать настройки игр | Измерять FPS и время кадра в одинаковой сцене, сравнивать прогоны и экспортировать результаты |
-| Управлять питанием и мониторами | Выбирать схему питания, менять яркость и частоту на поддерживаемых дисплеях |
-| Настраивать привязку ядер | Выбирать логические процессоры для игры или для прерываний поддерживаемого устройства |
-| Использовать переносной комплект | Запускать приложение с флешки и использовать заранее добавленные установщики без сети |
+- **Настройка Windows.** Оформление, автозагрузка и выбранные системные компоненты в одном окне. У поддерживаемых настроек есть откат.
+- **Мониторинг.** Нагрузка процессора, графики и памяти, сеть и доступные температурные датчики в основном окне и трее.
+- **Замеры в играх.** FPS, время кадра, сравнение двух прогонов и экспорт результатов. Для сравнения повторяйте одну и ту же сцену.
+- **Оборудование.** Схемы питания, яркость и частота поддерживаемых мониторов, привязка ядер для игр и прерываний поддерживаемых устройств.
 
-Откройте нужный раздел и прочитайте описание настройки перед применением. Для игр сначала сделайте замер с исходными настройками, затем повторите ту же сцену после изменения. Результат зависит от ПК, драйвера и игры.
+Распакуйте архив и запустите `Ultimate Tweaks.exe`. Диагностика и доступный откат бесплатны. Приложение можно запускать с флешки. Для установки программ без интернета заранее добавьте нужные установщики.
 
-### Отзывы и поддержка
+### Ultimate Tweaks Pro · $12
 
-В приложении ссылки на канал и обсуждение находятся в **Настройки → Telegram**.
+Лицензия на один ПК открывает применение настроек Pro, установку программ и игровые профили. После активации на этом ПК она работает без интернета, в том числе при запуске с флешки.
 
-Релизы и инструкции выходят в Telegram-канале. Вопросы, отзывы и предложения оставляйте в группе обсуждений через кнопку «Прокомментировать». Чтобы обратиться к REZZKIY в общем обсуждении, напишите @pazhiloyadmin в сообщении. Код активации, подтверждение оплаты и запрос на ручную оптимизацию отправляйте автору в личный чат. [Открыть обсуждение](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Написать REZZKIY лично](https://t.me/pazhiloyadmin)
+1. В приложении откройте **Настройки → Скопировать код**.
+2. Отправьте код автору в Telegram и оплатите по подходящему для вашего региона способу.
+3. Получив файл `.license`, нажмите **Активировать Pro** и выберите этот файл.
 
-### Ultimate Tweaks Pro — $12
+[Написать для активации](https://t.me/pazhiloyadmin)
 
-Диагностика и доступный откат бесплатны. Pro открывает применение защищённых твиков, установку программ и игровые профили. Автор выдаёт файл .license для вашего ПК. После активации лицензия работает без интернета на этом ПК, в том числе при запуске с флешки.
+### Ручная оптимизация от REZZKIY · $25
 
-1. [Скачайте приложение](https://github.com/REZZKIY-OPTIMIZATION/ultimate-tweaks-releases/releases/latest) и откройте **Настройки → Скопировать код**.
-2. Напишите автору и отправьте код активации. Согласуйте способ оплаты. [Telegram @pazhiloyadmin](https://t.me/pazhiloyadmin)
-3. Получив файл .license, выберите **Активировать Pro**.
+Индивидуальная настройка Windows под ваш ПК и игры. Перед оплатой напишите автору и укажите процессор, видеокарту, игры и что хочется улучшить, например просадки FPS или скачки времени кадра. REZZKIY согласует объём работы и подберёт настройки под вашу конфигурацию. Результат зависит от оборудования, драйверов и игры.
 
-### Ручная оптимизация Windows от REZZKIY — $25
-
-Отдельная услуга для тех, кто хочет индивидуальную настройку под свой компьютер и игры. Напишите, какие у вас процессор и видеокарта, во что вы играете и что хотите улучшить. Автор согласует объём работы и подберёт настройки под вашу конфигурацию. [Обсудить в Telegram](https://t.me/pazhiloyadmin)
+[Обсудить ручную оптимизацию](https://t.me/pazhiloyadmin)
 
 ### Оплата
 
-- **За пределами СНГ** · [Лицензия Pro · $12](https://donatello.to/REZZKIY?g=oplata-po-ultimate-tweaks) · [Ручная оптимизация · $25](https://donatello.to/REZZKIY?g=oplata-ru-ch-noy-optimiza-ts-ii-ultimate-rezzkiy)
-- **Для СНГ только криптовалюта** · сеть TRC20. Уточните у автора валюту и сумму перевода до оплаты. После оплаты отправьте подтверждение в личные сообщения. [Telegram @pazhiloyadmin](https://t.me/pazhiloyadmin)
+| Регион | Способ оплаты |
+| --- | --- |
+| За пределами СНГ | [Pro · $12 через Donatello](https://donatello.to/REZZKIY?g=oplata-po-ultimate-tweaks) · [Ручная оптимизация · $25 через Donatello](https://donatello.to/REZZKIY?g=oplata-ru-ch-noy-optimiza-ts-ii-ultimate-rezzkiy) |
+| СНГ | Только криптовалюта через TRC20. До перевода уточните валюту и сумму у автора. |
 
-`TLdQ3nKwyQ28ByhDcjX6MUf7e636XsHCVq`
+Кошелёк TRC20 · `TLdQ3nKwyQ28ByhDcjX6MUf7e636XsHCVq`
+
+Код активации и подтверждение оплаты отправляйте в [личный чат с @pazhiloyadmin](https://t.me/pazhiloyadmin).
+
+### Где задать вопрос
+
+Обновления и инструкции выходят в [канале Telegram](https://t.me/ultimatetweaks_by_rezzkiy). Отзывы, вопросы и предложения оставляйте в [обсуждении](https://t.me/ultimatetweaks_by_rezzkiy/5). В приложении обе ссылки находятся в **Настройки → Telegram**.
 
 ## English
 
-**Ultimate Tweaks** is a Windows 11 app for adjusting system settings, monitoring your PC, and comparing performance before and after a change. It supports desktops and laptops and offers English and Russian interfaces.
+### What the app does
 
-| Feature | What you can do |
-| --- | --- |
-| Windows settings | Manage appearance, startup apps, and selected Windows components |
-| PC monitoring | View usage, available sensors, and network activity in the app or system tray |
-| Game performance testing | Measure FPS and frame time, compare runs in the same scene, and export results |
-| Power and displays | Switch power plans and adjust brightness and refresh rate on supported displays |
-| CPU and device affinity | Select logical processors for games or interrupts on supported devices |
-| Portable use | Run from a USB drive and use installers you have prepared for offline use |
+- **Windows settings.** Manage appearance, startup apps, and selected Windows components. Supported changes can be rolled back.
+- **Monitoring.** See CPU, GPU, RAM, network activity, and available temperature readings in the main window or system tray.
+- **Game performance.** Measure FPS and frame time, compare two runs, and export results. Repeat the same scene to make the comparison meaningful.
+- **Hardware controls.** Switch power plans, adjust brightness and refresh rate on supported displays, and set CPU affinity for games or interrupts on supported devices.
 
-Review the description before applying a setting. For game tuning, record a baseline and repeat the same scene after making a change. Results vary with hardware, drivers, and games.
+Extract the ZIP and run `Ultimate Tweaks.exe`. Diagnostics and supported rollbacks are free. The app can run from a USB drive. For offline software installation, add the installers you need in advance.
 
-### Reviews and support
+### Ultimate Tweaks Pro · $12
 
-In the app, open **Settings → Telegram** to find the announcements channel and discussion group.
+A license for one PC unlocks Pro tweaks, software installation, and game profiles. Once activated, it works offline on that PC, including when you run the app from a USB drive.
 
-Release announcements and guides are published in the Telegram channel. Use the discussion group for questions, reviews, and suggestions. Mention @pazhiloyadmin in a comment to reach REZZKIY in the group. Send activation codes, payment confirmations, and manual tuning requests privately. [Open the discussion](https://t.me/ultimatetweaks_by_rezzkiy/5) · [Message REZZKIY privately](https://t.me/pazhiloyadmin)
+1. In the app, open **Settings → Copy code**.
+2. Send the code to the author on Telegram and use the payment method for your region.
+3. Once you receive the `.license` file, choose **Activate Pro** and select it.
 
-### Ultimate Tweaks Pro — $12
+[Message REZZKIY for activation](https://t.me/pazhiloyadmin)
 
-Diagnostics and supported rollbacks are free. Pro unlocks gated tweaks, software installation, and game profiles. The author issues a .license file for your PC. Once activated, it works offline on that PC, including when you run the app from a USB drive.
+### Manual Windows tuning by REZZKIY · $25
 
-1. [Download Ultimate Tweaks](https://github.com/REZZKIY-OPTIMIZATION/ultimate-tweaks-releases/releases/latest) and open **Settings → Copy code**.
-2. Send the activation code to the author and agree on the payment method. [Telegram @pazhiloyadmin](https://t.me/pazhiloyadmin)
-3. Choose **Activate Pro** and select the .license file you received.
+Individual tuning for your hardware and games. Before paying, tell REZZKIY your CPU, GPU, the games you play, and what you want to improve, such as FPS drops or frame-time spikes. REZZKIY will agree on the scope with you and tailor the settings to your PC. Results vary with hardware, drivers, and games.
 
-### Manual Windows optimization by REZZKIY — $25
-
-A separate service for users who want their PC tuned for their hardware and games. Send your CPU, GPU, the games you play, and the issue you want to address. REZZKIY will agree on the scope with you and tailor the settings to your PC. [Discuss on Telegram](https://t.me/pazhiloyadmin)
+[Discuss manual tuning](https://t.me/pazhiloyadmin)
 
 ### Payment
 
-- **Outside the CIS** · [Pro license · $12](https://donatello.to/REZZKIY?g=oplata-po-ultimate-tweaks) · [Manual optimization · $25](https://donatello.to/REZZKIY?g=oplata-ru-ch-noy-optimiza-ts-ii-ultimate-rezzkiy)
-- **CIS customers pay in cryptocurrency only** · TRC20 network. Confirm the asset and amount with the author before sending funds. Send your payment confirmation privately. [Telegram @pazhiloyadmin](https://t.me/pazhiloyadmin)
+| Region | Payment method |
+| --- | --- |
+| Outside the CIS | [Pro · $12 via Donatello](https://donatello.to/REZZKIY?g=oplata-po-ultimate-tweaks) · [Manual tuning · $25 via Donatello](https://donatello.to/REZZKIY?g=oplata-ru-ch-noy-optimiza-ts-ii-ultimate-rezzkiy) |
+| CIS | Cryptocurrency only via TRC20. Confirm the asset and amount with the author before transferring funds. |
 
-`TLdQ3nKwyQ28ByhDcjX6MUf7e636XsHCVq`
+TRC20 wallet · `TLdQ3nKwyQ28ByhDcjX6MUf7e636XsHCVq`
 
-## Интерфейс / Screenshots
+Send your activation code and payment confirmation in a [private Telegram message to @pazhiloyadmin](https://t.me/pazhiloyadmin).
 
-<img src="windows-overview.png" alt="Главное окно Ultimate Tweaks / Ultimate Tweaks main window" width="960">
+### Where to ask questions
 
-<img src="windows-tray.png" alt="Быстрая панель в трее / System tray quick panel" width="410">
+Follow the [Telegram channel](https://t.me/ultimatetweaks_by_rezzkiy) for releases and guides. Use the [discussion group](https://t.me/ultimatetweaks_by_rezzkiy/5) for reviews, questions, and feedback. Both links are available under **Settings → Telegram**.
 
 ## Авторы / Credits
 
-Ultimate Tweaks by **REZZKIY**. Источник части настроек / Source of selected tweaks: [Ultimate by FR33THY](https://github.com/FR33THYFR33THY/Ultimate).
-
+Ultimate Tweaks by **REZZKIY**. Источник части настроек / Source of selected tweaks · [Ultimate by FR33THY](https://github.com/FR33THYFR33THY/Ultimate).
